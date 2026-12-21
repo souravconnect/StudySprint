@@ -1,0 +1,2 @@
+# StudySprint
+Smart Study Planner
